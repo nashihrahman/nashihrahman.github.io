@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- native-managed-sitemap -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://nashihrahman.github.io/</loc></url>
+  <url><loc>https://nashihrahman.github.io/about/</loc></url>
+  <url><loc>https://nashihrahman.github.io/contact/</loc></url>
+  <url><loc>https://nashihrahman.github.io/journey/</loc></url>
+  <url><loc>https://nashihrahman.github.io/molecular-explorer/</loc></url>
+  <url><loc>https://nashihrahman.github.io/projects/</loc></url>
+  <url><loc>https://nashihrahman.github.io/research/</loc></url>
+</urlset>

@@ -1,0 +1,4 @@
+# native-managed-robots
+User-agent: *
+Allow: /
+Sitemap: https://nashihrahman.github.io/sitemap.xml
