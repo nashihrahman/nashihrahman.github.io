@@ -1,0 +1,590 @@
+/* native-managed-desktop-overview */
+:root{color-scheme:light;--navy:#142632;--teal:#427970;--ivory:#f5f4ef;--ink:#142632;--muted:#5a646a;--line:#d7e1dc;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--ivory);color:var(--ink)}header,footer{background:var(--navy);color:#e7efed}nav{max-width:1050px;margin:auto;display:flex;align-items:center;gap:1.5rem;padding:1rem 1.5rem}nav a{color:#e7efed;text-decoration:none}nav .brand{color:#a9c9c1;font-weight:750;font-size:1.4rem;margin-right:auto}main{max-width:850px;margin:auto;padding:3rem 1.5rem;min-height:537.6px}h1,h2{line-height:1.2;overflow-wrap:anywhere}h1{font-size:clamp(2rem,68.3px,3rem);letter-spacing:-.04em;margin:.5rem 0 1rem}h2{font-size:1.35rem;margin:1.5rem 0 .6rem}p{overflow-wrap:anywhere}a{color:#32695f;text-underline-offset:.2em}.eyebrow{color:#32695f;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.78rem}.meta{color:var(--muted);font-size:.88rem}.lead{font-size:1.15rem;color:#415a56;border-left:3px solid #729d98;padding-left:1rem}.article-body{max-width:70ch}.article-body p{line-height:1.85}.entry{background:#fff;border:1px solid var(--line);border-radius:8px;padding:1rem 1.4rem;margin:1rem 0}.entry h2{margin:.4rem 0}.entry h2 a{text-decoration:none}.entry h2 a:hover{text-decoration:underline}footer{text-align:center;padding:1.4rem;font-size:.85rem}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #729d98;outline-offset:3px}.hero{padding:1rem 0 2rem;border-bottom:1px solid var(--line)}.hero .lead{border:0;padding:0}.notice{font-size:.9rem;color:#5a646a}.actions{display:flex;gap:.6rem;flex-wrap:wrap}button,.button{font:inherit;cursor:pointer;background:#32695f;color:white;border:1px solid #32695f;border-radius:5px;padding:.6rem .9rem;text-decoration:none}button.secondary{background:#fff;color:#32695f}button:hover{filter:brightness(.93)}
+
+.article-body h3{font-size:1.12rem;line-height:1.3;margin:1.3rem 0 .5rem;overflow-wrap:anywhere}.article-body li{overflow-wrap:anywhere;margin:.35rem 0}.article-body sup,.article-body sub{line-height:0}
+
+.article-figure{margin:1.5rem auto;max-width:100%}.article-figure img{display:block;width:100%;height:auto}.article-figure figcaption{font-size:.9rem;color:#526360;margin-top:.5rem;overflow-wrap:anywhere}.figure-small{width:40%}.figure-medium{width:70%}.figure-full{width:100%}.align-left{margin-left:0}.align-right{margin-right:0}.align-center{margin-inline:auto}
+
+header nav{flex-wrap:wrap;row-gap:.55rem}header nav a{white-space:nowrap}
+
+.section-image{margin:1.5rem 0}.section-image img{display:block;max-width:100%;height:auto;border-radius:6px;object-fit:contain;max-height:560px}
+
+/* V0.4A public site only. Shared editor styles above remain unchanged. */
+.public-site{--paper:#fcfbf8;--accent:#427970;--soft:#729d98;--pale:#a9c9c1;--line:#dce3dc;--muted:#536561;background:var(--ivory);display:flex;flex-direction:column;min-height:768px;font-size:16px;line-height:1.7}
+.public-site .skip-link{position:absolute;left:1rem;top:-8rem;padding:.7rem 1rem;background:white;color:var(--navy);z-index:10}.public-site .skip-link:focus{top:.5rem}
+.public-site .site-header{background:var(--navy);border-bottom:3px solid var(--soft)}
+.public-site .site-header nav{max-width:1240px;padding:1.15rem clamp(1.2rem,54.64px,3rem);display:flex;align-items:center;gap:1.2rem 2rem;flex-wrap:wrap}
+.public-site nav .brand{font-size:1.8rem;letter-spacing:-.06em;font-weight:800;line-height:1.2;flex-shrink:0;margin:0 auto 0 0}
+.public-site .site-links{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.25rem;justify-content:flex-end;min-width:0}
+.public-site .site-links a{font-size:.85rem;line-height:1.5;padding:.35rem 0;border-bottom:2px solid transparent;white-space:normal;color:#e8efed}
+.public-site .site-links a:hover,.public-site .site-links a[aria-current]{color:#b9dad0;border-color:#a9c9c1}
+.public-site main{width:100%;max-width:1240px;flex:1;min-height:0;padding:clamp(2.2rem,68.3px,4.7rem) clamp(1.2rem,54.64px,3rem) 4.5rem}
+.public-site h1,.public-site h2,.public-site h3{color:var(--navy);line-height:1.15;overflow-wrap:anywhere;letter-spacing:-.035em}
+.public-site h1{font-size:clamp(2.45rem,76.496px,4.65rem);font-weight:750;margin:.2rem 0 1.25rem}
+.public-site h2{font-size:clamp(1.45rem,36.882px,2.2rem);margin:.25rem 0 1rem}.public-site h3{font-size:1.22rem;margin:.4rem 0 .7rem}
+.public-site .eyebrow{font-size:.72rem;letter-spacing:.16em;font-weight:750;color:#32695f;margin:0 0 .7rem}
+.public-site .button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:#32695f;border-color:#32695f;padding:.72rem 1.15rem;border-radius:6px;font-weight:650;font-size:.92rem}
+.public-site .button:hover{background:var(--navy);border-color:var(--navy)}.public-site .button-outline{color:#32695f;background:transparent;border:1px solid #427970}.public-site .button-outline:hover{color:white;background:#32695f}
+.public-site .text-link{font-size:.91rem;font-weight:650;text-underline-offset:.24em;color:#32695f}.public-site .text-link:hover{color:var(--navy)}
+.public-site .home-hero{padding:0 0 clamp(2.5rem,68.3px,4.2rem);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(2rem,81.96px,5rem);align-items:center;border-bottom:1px solid #cad8d1}
+.public-site .hero-tagline{color:#32695f;font-weight:650;font-size:clamp(1rem,30.052px,1.35rem);margin:.1rem 0 1.35rem}.public-site .hero-intro{color:#415653;max-width:60ch;font-size:1.04rem}.public-site .hero-copy .actions{margin-top:1.7rem;gap:.7rem}
+.public-site .hero-visual{min-width:0}.public-site .hero-portrait{margin:0;border-radius:26px 26px 110px 26px;background:#dfe8e1;overflow:hidden;border:1px solid #c7d8cd;padding:10px;box-shadow:0 18px 50px #14263212}.public-site .hero-portrait img{display:block;width:100%;max-height:510px;height:auto;object-fit:contain;border-radius:18px 18px 100px 18px}
+.public-site .hero-art{isolation:isolate;aspect-ratio:1/1;max-width:450px;margin:auto;position:relative;display:grid;place-items:center;overflow:hidden;border-radius:24px 24px 96px 24px;background:radial-gradient(circle at 74% 20%,#315b58 0,transparent 44%),linear-gradient(145deg,#203c45,#142632 80%);box-shadow:0 18px 45px #14263218}
+.public-site .orbit{position:absolute;left:50%;top:50%;width:75%;height:38%;border:1px solid #a9c9c199;border-radius:50%;transform:translate(-50%,-50%) rotate(0deg)}.public-site .orbit-two{transform:translate(-50%,-50%) rotate(60deg)}.public-site .orbit-three{transform:translate(-50%,-50%) rotate(-60deg)}.public-site .hero-monogram{font-size:clamp(2rem,95.62px,4rem);letter-spacing:-.07em;font-weight:750;color:#d2e8df;background:#142632;line-height:1;padding:.3em;border-radius:50%;z-index:1}.public-site .orbital-dot{position:absolute;width:11px;height:11px;border-radius:50%;background:#a9c9c1;box-shadow:0 0 0 5px #a9c9c125}.public-site .dot-one{left:20%;top:34%}.public-site .dot-two{right:14%;top:52%}.public-site .dot-three{left:42%;bottom:19%}
+.public-site .home-block{padding:clamp(2.3rem,54.64px,3.7rem) 0 0}.public-site .block-heading{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:.4rem 1.5rem;margin-bottom:1.2rem}.public-site .block-heading h2{margin:0}.public-site .block-heading .eyebrow{margin-bottom:.45rem}
+.public-site .journal-grid,.public-site .section-grid,.public-site .content-entries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:stretch}.public-site .section-grid,.public-site.layout-home .journal-grid,.public-site.layout-home .content-entries{grid-template-columns:repeat(3,minmax(0,1fr))}
+.public-site .entry,.public-site .section-tile{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:clamp(1.15rem,34.15px,1.8rem);margin:0;box-shadow:0 3px 12px #14263206}.public-site .entry h2{font-size:1.35rem;line-height:1.3;margin:.3rem 0 .75rem}.public-site .entry h2 a,.public-site .section-tile h3 a{color:var(--navy);text-decoration:none}.public-site .entry h2 a:hover,.public-site .section-tile h3 a:hover{text-decoration:underline;color:#32695f}.public-site .entry p,.public-site .section-tile p{margin:.5rem 0;color:#415653}.public-site .entry .eyebrow,.public-site .section-tile .eyebrow{color:#32695f}.public-site .entry .meta{font-size:.79rem;color:var(--muted);margin-top:1rem}.public-site .section-tile{border-top:3px solid #729d98}.public-site .section-tile .text-link{display:inline-block;margin-top:.5rem}
+.public-site .page-intro{max-width:900px;margin:0 0 2rem;padding:0 0 1.7rem;border-bottom:1px solid #cad8d1}.public-site .page-intro h1{font-size:clamp(2.3rem,68.3px,3.9rem);margin:.25rem 0 .9rem}.public-site .page-subtitle{max-width:68ch;font-size:clamp(1.05rem,27.32px,1.25rem);color:#415653;margin:0}
+.public-site .section-intro{max-width:900px;margin-bottom:2rem}.public-site .section-prose{max-width:74ch;font-size:1.05rem}.public-site .section-intro.has-image{display:grid;max-width:none;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:2rem;align-items:start}.public-site .section-image{margin:0 0 1rem;min-width:0}.public-site .section-image img{max-width:100%;max-height:580px;height:auto;border-radius:10px;object-fit:contain}.public-site .content-entry .section-image{margin:1rem 0}.public-site .content-entry p:last-child{margin-bottom:0}
+.public-site .entries-journey,.public-site .entries-publications,.public-site .entries-cv,.public-site .entries-contact{grid-template-columns:minmax(0,1fr);max-width:900px}.public-site .entries-journey{padding-left:1.5rem;border-left:2px solid #a9c9c1}.public-site .entries-journey .entry{position:relative}.public-site .entries-journey .entry::before{content:'';position:absolute;width:12px;height:12px;border:3px solid var(--ivory);background:#427970;border-radius:50%;top:1.5rem;left:-2rem}.public-site .entries-publications .entry{border-left:3px solid #729d98}.public-site .cv-download{margin:0 0 2rem}
+.public-site.layout-article main{max-width:900px}.public-site.layout-article h1{font-size:clamp(2.15rem,65.568px,3.6rem)}.public-site .article-back{margin:0 0 2rem}.public-site.layout-article .lead{margin:1.6rem 0 2rem;font-size:1.17rem;border-left:3px solid #729d98}.public-site .article-body{max-width:none;font-size:1.06rem;line-height:1.85}.public-site .article-body h2{font-size:1.65rem;margin:2rem 0 .8rem}.public-site .article-body h3{font-size:1.3rem;margin:1.65rem 0 .7rem}.public-site .article-figure img{border-radius:4px}.public-site .article-figure figcaption{text-align:center}
+.public-site .site-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;text-align:left;padding:2rem max(clamp(1.2rem,54.64px,3rem),calc((100% - 1144px)/2));color:#dce8e4;font-size:.83rem}.public-site .site-footer p{margin:.2rem 0}.public-site .footer-name{font-weight:750;font-size:1.05rem;color:#e7efed}.public-site .local-status{color:#a9c9c1;font-size:.76rem}.public-site .site-footer a{color:#dce8e4}
+
+
+@media(prefers-reduced-motion:reduce){.public-site *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* V0.4B: approved borderless scientific identity. Public selectors only. */
+.public-site [hidden]{display:none!important}
+.public-site .site-header{position:sticky;top:0;z-index:20;border-bottom:1px solid #49645f;background:#142632}
+.public-site .site-header nav{max-width:1240px;gap:.65rem 1.25rem;padding:.95rem clamp(1.2rem,54.64px,3rem);flex-wrap:wrap}
+.public-site nav .brand{margin:0;font-size:1.85rem}
+.public-site .brand-name{font-size:.66rem;line-height:1.35;font-weight:750;letter-spacing:.045em;text-transform:uppercase;color:#dce9e4;max-width:10ch;border-left:1px solid #45605e;padding-left:.8rem;margin-right:auto;overflow-wrap:anywhere}
+.public-site .site-links{gap:.25rem 1rem;flex:1;justify-content:flex-end}
+.public-site .site-links a{font-size:.8rem}
+.public-site .theme-toggle,.public-site .menu-toggle{background:transparent;border:1px solid #56746f;color:#dce9e4;border-radius:7px;min-width:40px;min-height:40px;padding:.4rem .6rem;font-size:.85rem}
+.public-site .menu-toggle{display:none}
+.public-site.layout-home main{max-width:none;padding:0 0 4.5rem;overflow:hidden}
+.public-site .home-hero{display:block;position:relative;isolation:isolate;background:radial-gradient(ellipse at 84% 42%,#2f5553 0%,#203c41 29%,#142632 66%);border-bottom:0;padding:0;color:#e7efed}
+.public-site .hero-inner{max-width:1240px;position:relative;isolation:isolate;min-height:560px;padding:clamp(4rem,109.28px,6.7rem) clamp(1.2rem,54.64px,3rem);margin:auto;display:flex;align-items:center}
+.public-site .hero-copy{position:relative;z-index:2;width:68%;min-width:0}
+.public-site .hero-copy .eyebrow{color:#a9c9c1;letter-spacing:.17em}
+.public-site .hero-copy .eyebrow::before{content:'';display:inline-block;vertical-align:middle;width:1.6rem;height:1px;margin-right:.7rem;background:#729d98}
+.public-site .hero-copy h1{font-size:clamp(2.25rem,60.787px,4.15rem);line-height:1.1;letter-spacing:-.045em;font-weight:780;color:#f5f4ef;margin:1.2rem 0 .9rem}
+.public-site .hero-copy h1 span{color:#a9c9c1}
+.public-site .hero-copy h1.standard-name{white-space:nowrap;overflow-wrap:normal}
+.public-site .hero-tagline{font-weight:500;color:#e4efea;font-size:clamp(1rem,21.856px,1.25rem);margin:0 0 1.15rem}
+.public-site .hero-intro{max-width:49ch;color:#c6d8d3;font-size:1.02rem}
+.public-site .hero-copy .actions{margin-top:1.7rem;gap:.7rem}
+.public-site .home-hero .button{background:#a9c9c1;color:#142632;border-color:#a9c9c1}
+.public-site .home-hero .button-outline{background:transparent;color:#e7efed;border-color:#729d98}
+.public-site .home-hero .button:hover{background:#d7e5df;border-color:#d7e5df;color:#142632}
+.public-site .hero-visual{position:absolute;right:-3%;top:50%;width:73%;transform:translateY(-50%);z-index:0;pointer-events:none}
+.public-site .hero-art{isolation:auto;position:relative;display:block;max-width:none;width:100%;aspect-ratio:auto;margin:0;overflow:visible;border:0;border-radius:0;box-shadow:none;background:transparent}
+.public-site .hero-art::before,.public-site .hero-art::after{display:none}
+.public-site .hero-art svg{display:block;width:100%;height:auto;mask-image:linear-gradient(to right,transparent 0%,#0005 17%,#000 43%)}
+.public-site .hero-art .molecular-network{opacity:.25}
+.public-site .hero-art-label{display:flex;justify-content:flex-end;gap:1.2rem;margin:0 9% 0 0;text-transform:uppercase;letter-spacing:.12em;color:#a9c9c1;font-weight:600;font-size:.59rem;opacity:.85}
+.public-site .hero-dots{animation:nr-float 5s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}
+@keyframes nr-float{to{transform:translateY(-6px)}}
+.public-site .home-hero.has-portrait .hero-inner{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.8fr);gap:2rem}
+.public-site .home-hero.has-portrait .hero-copy{width:100%}
+.public-site .home-hero.has-portrait .hero-copy h1.standard-name{white-space:normal}
+.public-site .home-hero.has-portrait .hero-visual{position:relative;right:auto;top:auto;transform:none;width:100%;pointer-events:auto}
+.public-site .hero-portrait{border-radius:16px;background:#203d40;border-color:#56746f;padding:9px;box-shadow:none}
+.public-site .hero-portrait img{border-radius:10px;max-height:420px}
+.public-site.layout-home .home-block{max-width:1240px;margin:auto;padding:clamp(2.8rem,81.96px,5rem) clamp(1.2rem,54.64px,3rem) 0}
+.public-site .home-section .block-heading,.public-site .latest-notes .block-heading{padding-bottom:1.2rem;border-bottom:1px solid var(--line)}
+.public-site .home-section-intro{max-width:70ch;margin-bottom:1.6rem}
+.public-site .home-section-intro h3{font-size:1.25rem}
+.public-site .home-section-intro h3 a{color:var(--ink);text-decoration:none}
+.public-site .home-section-intro p{color:var(--muted);margin:.4rem 0}
+.public-site .home-detail{font-size:.84rem;font-weight:650;color:#32695f}
+.public-site .home-section .section-tile{border-top:1px solid var(--line);box-shadow:none}
+.public-site .home-journey .section-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.public-site .entries-journey .entry{padding:1.4rem 1.6rem}
+.public-site .journey-detail{margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--line)}
+.public-site .journey-detail summary{cursor:pointer;color:#32695f;font-size:.9rem;font-weight:650}
+.public-site .journal-tools{display:flex;flex-wrap:wrap;gap:1rem;align-items:end;margin:0 0 1.5rem}
+.public-site .journal-tools label,.public-site .concept-controls label{display:grid;gap:.35rem;font-weight:650;font-size:.88rem;color:var(--ink)}
+.public-site .journal-tools input,.public-site .journal-tools select,.public-site .concept-controls select{width:100%;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:.65rem .8rem;font:inherit;font-weight:400;min-width:0}
+.public-site .journal-tools label:first-child{flex:1 1 240px}.public-site .journal-tools label:nth-child(2){flex:0 1 230px}
+.public-site #journal-status{flex-basis:100%;margin:0;font-size:.83rem;color:var(--muted)}
+.public-site .concept-lab{margin-top:3rem;padding:clamp(1rem,40.98px,2rem);border:1px solid var(--line);background:var(--paper);border-radius:13px}
+.public-site .concept-lab>p{max-width:70ch;color:var(--muted)}
+.public-site .concept-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;margin:1.5rem 0}
+.public-site .concept-controls input{width:100%;accent-color:#427970}
+.public-site .concept-display{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;align-items:center;background:#e1eae4;border-radius:10px;padding:1rem;color:#263c39}
+.public-site .concept-display svg{width:100%;max-width:420px;height:auto;margin:auto}
+.public-site .concept-display p{font-size:.9rem;margin:0}
+/* Dark mode preserves contrast while keeping the navy header and hero unchanged. */
+html.public-dark{color-scheme:dark}
+html.public-dark .public-site{--ivory:#172b33;--paper:#203740;--ink:#e4efea;--muted:#bdd0ca;--line:#42605c;background:var(--ivory);color:var(--ink)}
+html.public-dark .public-site h1,html.public-dark .public-site h2,html.public-dark .public-site h3,html.public-dark .public-site .entry h2 a,html.public-dark .public-site .section-tile h3 a{color:var(--ink)}
+html.public-dark .public-site .eyebrow,html.public-dark .public-site .text-link,html.public-dark .public-site a:not(.button),html.public-dark .public-site .journey-detail summary,html.public-dark .public-site .home-detail{color:#a9c9c1}
+html.public-dark .public-site .entry p,html.public-dark .public-site .section-tile p,html.public-dark .public-site .page-subtitle,html.public-dark .public-site .lead,html.public-dark .public-site .article-figure figcaption{color:#c2d4ce}
+html.public-dark .public-site .entry .meta{color:#bdd0ca}
+html.public-dark .public-site .button-outline{color:#dce9e4;border-color:#729d98}
+html.public-dark .public-site .concept-display{background:#d5e4dd;color:#263c39}
+html.public-dark .public-site .skip-link{color:#142632;background:white}
+
+
+
+@media(prefers-reduced-motion:reduce){.public-site .hero-dots{animation:none}}
+
+/* V0.5A: typography refinements. */
+.public-site .brand-name{max-width:20ch;min-width:max-content;overflow-wrap:normal;word-break:normal;flex-shrink:0;white-space:normal}
+/* Custom titles may be long: only the standard two-line identity is guaranteed. */
+.public-site .brand-name:not(:has(br)){min-width:0;max-width:20ch;overflow-wrap:break-word}
+.public-site .hero-intro{max-width:55ch;line-height:1.8;text-align:justify;text-align-last:left;hyphens:auto}
+.public-site .hero-intro p{margin:0 0 .8rem}
+
+
+
+
+/* V0.5B/6A — native 3D scene integrated with the approved homepage. */
+.public-site .home-hero.has-molecule .hero-inner{min-height:650px;padding-bottom:6.5rem}
+.public-site .home-hero.has-molecule .hero-visual{width:65%;right:-1%;top:50%;pointer-events:none}
+.public-site .molecular-scene{max-width:none;isolation:isolate;color:#dce9e4}
+.public-site .molecule-view{position:relative;width:100%;aspect-ratio:1.48;min-height:220px}
+.public-site .molecule-view .molecule-fallback{position:absolute;inset:0;width:100%;height:100%;mask-image:none;object-fit:contain;pointer-events:none}
+.public-site .molecule-ready .molecule-fallback{visibility:hidden}
+.public-site .molecule-view canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;pointer-events:auto;cursor:grab}
+.public-site .molecule-view canvas:active{cursor:grabbing}
+.public-site .molecule-controls{position:relative;pointer-events:auto;width:min(100%,480px);margin:-.4rem 0 0 auto;display:grid;gap:.45rem;text-align:right}
+.public-site .molecule-control-row{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:flex-end;align-items:center}
+.public-site .molecule-controls button{font:inherit;font-size:.7rem;font-weight:600;border:1px solid #65817c;background:#142632d9;color:#dce9e4;padding:.35rem .65rem;border-radius:20px;min-height:32px;cursor:pointer}
+.public-site .molecule-controls button[aria-pressed=true]{background:#a9c9c1;color:#142632;border-color:#a9c9c1}
+.public-site .molecule-stage{font-size:.68rem;font-weight:650;color:#a9c9c1;margin-left:.25rem}
+.public-site .molecule-caption,.public-site .molecule-disclaimer,.public-site .molecule-status{font-size:.68rem;line-height:1.5;color:#c3d5d0;margin:0;text-align:right;max-width:440px;margin-left:auto}
+.public-site .molecule-disclaimer{opacity:.8}
+.public-site .home-hero.has-molecule.appearance-light,html:not(.public-dark) .public-site .home-hero.has-molecule.appearance-theme{background:radial-gradient(ellipse at 84% 42%,#dcebe6 0%,#fbfcfa 69%);color:#142632}
+.public-site .appearance-light .hero-copy h1,html:not(.public-dark) .public-site .appearance-theme .hero-copy h1{color:#142632}
+.public-site .appearance-light .hero-copy h1 span,html:not(.public-dark) .public-site .appearance-theme .hero-copy h1 span{color:#427970}
+.public-site .appearance-light .hero-copy .eyebrow,.public-site .appearance-light .hero-tagline,.public-site .appearance-light .hero-intro,.public-site .appearance-light .molecule-caption,.public-site .appearance-light .molecule-disclaimer,.public-site .appearance-light .molecule-status,.public-site .appearance-light .molecule-stage,html:not(.public-dark) .public-site .appearance-theme :is(.hero-copy .eyebrow,.hero-tagline,.hero-intro,.molecule-caption,.molecule-disclaimer,.molecule-status,.molecule-stage){color:#35505a}
+.public-site .appearance-light .button,html:not(.public-dark) .public-site .appearance-theme .button{background:#142632;color:#f5f4ef;border-color:#142632}
+.public-site .appearance-light .button-outline,html:not(.public-dark) .public-site .appearance-theme .button-outline{background:transparent;color:#142632;border-color:#427970}
+.public-site .appearance-light .molecule-controls button,html:not(.public-dark) .public-site .appearance-theme .molecule-controls button{background:#fbfcfadd;color:#142632;border-color:#729d98}
+.public-site .appearance-light .molecule-controls button[aria-pressed=true],html:not(.public-dark) .public-site .appearance-theme .molecule-controls button[aria-pressed=true]{background:#427970;color:white}
+.public-site .brand-name{min-width:max-content;max-width:none;word-break:normal;overflow-wrap:normal}
+
+
+.public-site [hidden]{display:none!important}
+
+.public-site .home-hero.has-molecule .hero-copy{pointer-events:none}.public-site .home-hero.has-molecule .hero-copy :is(a,h1,p,.hero-intro){pointer-events:auto}.public-site .home-hero.has-molecule .hero-copy .actions{pointer-events:none}
+
+/* V0.6B — restrained homepage and dedicated molecular explorer. */
+html:not(.public-dark) .public-site{--ivory:#fbfcfa;--paper:#ffffff;--ink:#142632;--muted:#35505a;--line:#dbe5df}
+html:not(.public-dark) .public-site .site-header{background:#fbfcfaf5;border-color:#dbe5df;color:#142632}
+html:not(.public-dark) .public-site nav .brand{color:#427970}
+html:not(.public-dark) .public-site .brand-name{color:#142632;border-color:#dbe5df}
+html:not(.public-dark) .public-site .site-links a{color:#35505a}
+html:not(.public-dark) .public-site .site-links a:is(:hover,[aria-current]){color:#142632;border-color:#427970}
+html:not(.public-dark) .public-site :is(.theme-toggle,.menu-toggle){color:#142632;border-color:#b7cbc3}
+.public-site .home-hero.has-molecule .hero-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(1rem,38.248px,2.5rem);min-height:0;padding:clamp(2rem,35.328px,4rem) clamp(1.2rem,54.64px,3rem);align-items:center}
+.public-site .home-hero.has-molecule .hero-copy{width:100%;pointer-events:auto}
+.public-site .home-hero.has-molecule .hero-copy h1.standard-name{font-size:clamp(2.1rem,56.006px,3.85rem)}
+.public-site .home-hero.has-molecule .hero-visual{position:relative;right:auto;top:auto;transform:none;width:100%;pointer-events:auto;max-width:none;margin:0}
+.public-site .home-hero.has-molecule .molecule-view{height:clamp(280px,376.32px,480px);min-height:0;aspect-ratio:auto}
+.public-site .molecule-home .molecule-controls{margin:0;width:100%;text-align:center;gap:.4rem}
+.public-site .molecule-home .molecule-control-row{justify-content:center}
+.public-site .molecule-home .molecule-caption,.public-site .molecule-home .molecule-status{max-width:100%;margin:0;text-align:center}
+.public-site .molecule-explore{display:block;text-align:center;margin:.65rem 0 .1rem;color:#a9c9c1;font-size:.82rem;pointer-events:auto}
+.public-site .appearance-light .molecule-explore,html:not(.public-dark) .public-site .appearance-theme .molecule-explore{color:#32695f}
+.public-site .home-hero.appearance-light,html:not(.public-dark) .public-site .home-hero.appearance-theme{background:radial-gradient(ellipse 60% 85% at 78% 50%,#e1eee9 0%,#fbfcfa 75%);color:#142632}
+.public-site .appearance-light .hero-copy .eyebrow,html:not(.public-dark) .public-site .appearance-theme .hero-copy .eyebrow{color:#427970}
+.public-site .appearance-light .hero-portrait,html:not(.public-dark) .public-site .appearance-theme .hero-portrait{background:#f0f5f2;border-color:#dbe5df}
+.public-site .molecular-explorer-page .explorer-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(1.3rem,54.64px,3rem);align-items:start}
+.public-site .molecule-explorer{min-width:0;color:var(--ink);background:radial-gradient(ellipse at center,#31534d35,transparent 72%);padding:.4rem 0 1rem}
+.public-site .molecule-explorer .molecule-view{height:clamp(300px,384px,550px);aspect-ratio:auto;min-height:0}
+.public-site .molecule-explorer .molecule-controls{width:100%;margin:0;text-align:center;gap:.7rem}
+.public-site .molecule-explorer .molecule-control-row{justify-content:center}
+.public-site .molecule-explorer :is(.molecule-caption,.molecule-status,.molecule-disclaimer){text-align:center;max-width:100%;margin:0}
+.public-site .molecule-scrub-label{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.5rem;color:var(--muted);font-size:.78rem}
+.public-site .molecule-scrub-label input{width:min(65%,300px);accent-color:#427970;padding:0;margin:0}
+.public-site .explorer-notes{padding:1.4rem 0;color:var(--muted);font-size:.92rem}
+.public-site .explorer-notes h2{font-size:1.45rem}.public-site .explorer-notes h3{margin-top:1.4rem}
+.public-site .atom-legend{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem}
+.public-site .atom-legend li{display:flex;align-items:center;gap:.5rem;font-size:.8rem}
+.public-site .atom-legend span{display:inline-block;width:14px;height:14px;border-radius:50%;border:1px solid #87948e;flex:none}
+.public-site .atom-c{background:#c7242e}.public-site .atom-h{background:#f5f5f5}.public-site .atom-n{background:#3359cc}.public-site .atom-o{background:#eaa119}.public-site .atom-cl{background:#4d9e5c}.public-site .atom-na{background:#8c8cc7}
+.public-site .atom-legend[data-palette=conventional] .atom-c{background:#8c949c}.public-site .atom-legend[data-palette=conventional] .atom-o{background:#e6211f}.public-site .atom-legend[data-palette=conventional] .atom-cl{background:#2ec24d}
+.public-site .explorer-explanations{margin-top:2.5rem}.public-site .explorer-back{margin-top:2rem}
+
+
+
+/* V0.6C — continuous, full-hero molecular environment; controls remain in normal flow. */
+html:not(.public-dark) .public-site .site-header{background:#142632;border-color:#49645f;color:#e7efed}
+html:not(.public-dark) .public-site nav .brand{color:#a9c9c1}
+html:not(.public-dark) .public-site .brand-name{color:#dce9e4;border-color:#45605e}
+html:not(.public-dark) .public-site .site-links a{color:#e8efed}
+html:not(.public-dark) .public-site .site-links a:is(:hover,[aria-current]){color:#b9dad0;border-color:#a9c9c1}
+html:not(.public-dark) .public-site :is(.theme-toggle,.menu-toggle){color:#dce9e4;border-color:#56746f}
+.public-site .site-header nav{max-width:none;padding-inline:clamp(1.2rem,68.3px,7rem)}
+
+ .public-site .home-hero.has-molecule{overflow:hidden}
+ .public-site .home-hero.has-molecule .hero-inner{max-width:none;min-height:620px;min-height:max(620px,calc(768px - 74px));grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:1rem;padding:3.5rem clamp(1.2rem,68.3px,7rem) 2rem;align-items:center}
+ .public-site .home-hero.has-molecule .hero-copy{width:100%;align-self:center;padding-bottom:2rem}
+ .public-site .home-hero.has-molecule .hero-copy h1.standard-name{font-size:clamp(2.35rem,63.519px,4.65rem);letter-spacing:-.045em}
+ .public-site .home-hero.has-molecule .hero-visual{position:static;transform:none;width:100%;align-self:end;pointer-events:none}
+ .public-site .home-hero.has-molecule .molecule-home{position:static;isolation:auto;pointer-events:none}
+ .public-site .home-hero.has-molecule .molecule-view{position:absolute;inset:0;width:100%;height:100%;min-height:0;aspect-ratio:auto;z-index:0;pointer-events:none}
+ .public-site .home-hero.has-molecule .molecule-view canvas{mask-image:linear-gradient(to bottom,#000 0%,#000 76%,#0009 88%,transparent 100%);pointer-events:auto}
+ .public-site .home-hero.has-molecule .molecule-view .molecule-fallback{inset:0 2% auto auto;width:54%;height:85%;mask-image:none}
+ .public-site .molecule-home :is(.molecule-controls,.molecule-status,.molecule-explore){position:relative;z-index:1;max-width:100%;pointer-events:auto}
+ .public-site .molecule-home .molecule-controls{width:min(100%,540px);margin-inline:auto}
+ .public-site .molecule-home .molecule-explore{width:max-content;max-width:100%;margin-inline:auto}
+
+
+
+/* V0.6D — a single compact hero control series and a shared navy footer. */
+.public-site .molecule-home .molecule-controls{gap:.4rem;width:100%;max-width:none}
+.public-site .molecule-home .molecule-control-row{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:.35rem}
+.public-site .molecule-home .molecule-controls button{white-space:nowrap;font-size:.72rem;font-weight:600;padding:.35rem .62rem;min-height:34px}
+.public-site .molecule-home .molecule-caption{font-size:.7rem;line-height:1.45}
+.public-site .molecule-home .molecule-explore{margin-top:.45rem}
+
+ .public-site .molecule-home .molecule-control-row{flex-wrap:nowrap}
+ .public-site .molecule-home .molecule-controls{width:100%;max-width:none}
+
+.public-site .site-footer{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:start;gap:1.5rem 3rem;background:#142632;color:#dce8e4;padding:2.5rem clamp(1.2rem,68.3px,7rem) 0}
+.public-site .site-footer .footer-mark{font-size:1.85rem;font-weight:800;letter-spacing:-.04em;line-height:1;color:#a9c9c1;margin:0 0 .7rem}
+.public-site .site-footer .footer-name{font-size:1.15rem;color:#f5f4ef}
+.public-site .site-footer .footer-role{color:#c9d6d1}
+.public-site .site-footer .local-status{color:#a9c9c1;font-size:.75rem;margin-top:.75rem}
+.public-site .footer-explore h2{font-size:.95rem;color:#f5f4ef;margin:0 0 .7rem}
+.public-site .site-footer .footer-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem 1rem;padding:0;margin:0;max-width:none;align-items:start;justify-content:start}
+.public-site .site-footer .footer-links a{color:#c9d6d1;overflow-wrap:break-word}
+.public-site .site-footer a:hover{color:#a9c9c1;text-decoration:underline}
+.public-site .footer-back{display:inline-block;margin-top:.8rem}
+.public-site .site-footer .footer-copyright{grid-column:1/-1;border-top:1px solid #405b60;text-align:center;padding:1.05rem 0;margin:0;color:#c9d6d1;font-size:.78rem;overflow-wrap:anywhere}
+
+
+/* V0.6E — more legible greeting, scoped to the homepage only. */
+.public-site .home-hero .hero-copy .eyebrow{font-size:clamp(.9rem,13.66px,1rem);letter-spacing:.14em;line-height:1.45}
+
+/* V0.7A: optional About profile sidebar; no changes to other layouts. */
+.public-site .section-about .section-intro.has-image{grid-template-columns:minmax(0,1fr) minmax(220px,340px);gap:clamp(2rem,68.3px,5rem)}
+.public-site .about-profile{min-width:0;max-width:340px;padding:0;align-self:start}
+.public-site .about-profile .section-image{margin:0 0 1.15rem}
+.public-site .about-profile .section-image img{width:100%;max-height:440px;object-fit:contain;object-position:center;box-shadow:0 5px 22px rgba(20,38,50,.12);border-radius:7px}
+.public-site .profile-contact p{margin:.4rem 0;overflow-wrap:anywhere;color:var(--muted)}
+.public-site .profile-socials{display:flex;flex-wrap:wrap;gap:.65rem 1rem;margin:1rem 0;align-items:center}
+.public-site .profile-social{display:inline-flex;gap:.4rem;align-items:center;color:var(--ink);font-size:.85rem;text-decoration:none;min-height:34px}
+.public-site .profile-social:hover{text-decoration:underline}
+.public-site .profile-social svg,.public-site .profile-mark{width:24px;height:24px;flex:0 0 24px}
+.public-site .profile-mark{display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:.8rem;border-radius:4px}
+.public-site .mark-orcid{background:#739c20;border-radius:50%}.public-site .mark-rg{background:#007e73}
+
+
+/* V0.7B.1 — approved static orbital atmosphere, behind the existing canvas. */
+.public-site.layout-home .home-hero.has-molecule .chemistry-atmosphere{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden;color:#477b83}
+.public-site.layout-home .home-hero.has-molecule .chemistry-atmosphere svg{display:block;width:100%;height:100%;opacity:.22}
+.public-site.layout-home .home-hero.has-molecule.appearance-dark .chemistry-atmosphere,html.public-dark .public-site.layout-home .home-hero.has-molecule.appearance-theme .chemistry-atmosphere{color:#a9c9c1}
+.public-site.layout-home .home-hero.has-molecule .hero-inner{z-index:1}
+
+
+/* V0.7A.3 — align homepage sections with the existing hero gutters, without changing the hero. */
+.public-site.layout-home .home-block{max-width:none;padding-inline:clamp(1.2rem,54.64px,3rem)}
+.public-site.layout-home .home-block{padding-inline:clamp(1.2rem,68.3px,7rem)}
+/* The original photograph remains a normal, accessible image; only CSS edges are blended. */
+.public-site .section-about .about-profile .section-image img{width:100%;max-height:none;height:auto;box-shadow:none;border:0;border-radius:24px;mask-image:radial-gradient(ellipse 72% 76% at 50% 44%,#000 57%,#000f 65%,#000b 82%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 72% 76% at 50% 44%,#000 57%,#000f 65%,#000b 82%,transparent 100%)}
+.public-site .section-about .section-prose{max-width:74ch;min-width:0}
+.public-site .section-about .profile-contact,.public-site .section-about .profile-socials{padding-inline:.35rem}
+.public-site .section-about .profile-socials{gap:.65rem .9rem}
+.public-site .section-about .profile-social svg,.public-site .section-about .profile-mark{width:28px;height:28px;flex-basis:28px}
+.public-site .section-about .section-prose p{text-align:justify}
+
+@supports (mask-composite:intersect){
+ .public-site .section-about .about-profile .section-image img{mask-image:linear-gradient(to right,transparent 0%,#000 7%,#000 93%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 5%,#000 89%,transparent 100%);mask-composite:intersect}
+}
+
+/* V0.7A.4 — compact About page; no changes to the shared header or other page layouts. */
+.public-site.layout-about main{padding-top:clamp(1.4rem,23.04px,2rem);padding-bottom:2.5rem}
+.public-site.layout-about .page-intro{max-width:none;margin-bottom:1.1rem;padding-bottom:.65rem}
+.public-site.layout-about .page-intro h1{font-size:clamp(2.25rem,50.542px,3.05rem);margin:.1rem 0 .35rem}
+.public-site.layout-about .page-intro .eyebrow{margin-bottom:.3rem}
+.public-site.layout-about .section-prose p:first-child{margin-top:0}
+.public-site.layout-about .section-prose p:last-child{margin-bottom:0}
+.public-site.layout-about .section-intro{margin-bottom:0}
+.public-site.layout-about .about-profile .section-image{margin-bottom:.6rem}
+.public-site.layout-about .profile-contact p{margin:.25rem 0}
+.public-site.layout-about .profile-socials{margin:.55rem 0 0;gap:.35rem .4rem}
+.public-site.layout-about .profile-social{font-size:.82rem;gap:.25rem}
+.public-site.layout-about .profile-social svg,.public-site.layout-about .profile-mark{width:24px;height:24px;flex-basis:24px}
+
+ .public-site.layout-about .section-intro.has-image{grid-template-columns:minmax(0,1fr) minmax(220px,clamp(240px,299.52px,300px));gap:clamp(1.5rem,54.64px,4rem)}
+ .public-site.layout-about .section-prose{line-height:1.65}
+ .public-site.layout-about .section-prose p{margin:0 0 .95rem}
+
+
+
+/* V0.7A.5 — compact local Gmail icon beside the public email. */
+.public-site.layout-about .profile-email{display:inline-flex;align-items:center;gap:.45rem;max-width:100%;vertical-align:middle}
+.public-site.layout-about .profile-email svg{width:20px;height:20px;flex:0 0 20px}
+.public-site.layout-about .profile-email span{min-width:0;overflow-wrap:anywhere}
+
+/* V0.7B — small approved About portrait; scoped to the home preview. */
+.public-site.layout-home .home-about-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center;gap:clamp(1.5rem,68.3px,5rem)}
+.public-site.layout-home .home-about-layout .home-section-intro{max-width:74ch;margin:0}
+.public-site.layout-home .home-about-portrait{display:block;width:min(100%,220px);justify-self:center}
+.public-site.layout-home .home-about-portrait .section-image{margin:0}
+.public-site.layout-home .home-about-portrait img{display:block;width:100%;height:auto;border:0;box-shadow:none;border-radius:20px;mask-image:radial-gradient(ellipse 72% 76% at 50% 44%,#000 57%,#000f 65%,#000b 82%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 72% 76% at 50% 44%,#000 57%,#000f 65%,#000b 82%,transparent 100%)}
+@supports(mask-composite:intersect){.public-site.layout-home .home-about-portrait img{mask-image:linear-gradient(to right,transparent 0%,#000 7%,#000 93%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 5%,#000 89%,transparent 100%);mask-composite:intersect}}
+.public-site.layout-home .home-about-layout .home-section-intro p{text-align:justify}
+
+/* Research: separate completed work and prospective interests; no experimental claims in future section. */
+.public-site .section-research .research-group{margin:2.3rem 0}
+.public-site .section-research .research-group>h2{margin:0 0 1rem;padding-bottom:.7rem;border-bottom:1px solid var(--line)}
+.public-site .section-research .entries-research{grid-template-columns:minmax(0,1fr);gap:1rem}
+.public-site .section-research .entries-research .content-entry{padding:clamp(1.15rem,35.516px,2rem)}
+.public-site .section-research .entries-research .content-entry p:not(.meta){max-width:80ch}
+.public-site .section-research .entries-research .content-entry h3{font-size:clamp(1.2rem,27.32px,1.55rem)}
+.public-site .section-research .entries-research .section-image img{max-height:340px;max-width:100%}
+.public-site .section-research .research-interest .entries-research{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+
+/* V0.7B.2 — open research previews and progressive technical detail. */
+.public-site.layout-home .home-research .research-preview-grid{gap:clamp(1rem,40.98px,2.5rem)}
+.public-site.layout-home .home-research .research-preview-item{min-width:0;padding:0 0 .7rem;background:none;border:0;box-shadow:none;overflow-wrap:anywhere}
+.public-site.layout-home .home-research .research-preview-item+.research-preview-item{border-left:1px solid var(--line);padding-left:clamp(1rem,40.98px,2rem)}
+.public-site.layout-home .home-research .research-index{font-size:.85rem;font-weight:700;color:#427970;letter-spacing:.12em;margin:0 0 .6rem}
+.public-site.layout-home .home-research .research-preview-item h3{font-size:clamp(1.1rem,21.856px,1.4rem);line-height:1.25;margin:0 0 .6rem}
+.public-site.layout-home .home-research .research-preview-item h3 a{color:var(--ink);text-decoration:none}
+.public-site.layout-home .home-research .research-preview-item p{margin:.5rem 0;color:var(--muted)}
+.public-site.layout-home .home-research .research-preview-item .home-detail{font-size:.8rem;font-weight:600}
+.public-site.layout-home .home-research .research-preview-item .research-more{font-size:.88rem}
+.public-site .section-research .entries-research .research-entry{border:0;border-radius:0;background:none;box-shadow:none;padding:0 0 1.2rem;min-width:0}
+.public-site .section-research .research-experience .research-entry+.research-entry{border-top:1px solid var(--line);padding-top:1.25rem}
+.public-site .section-research .research-entry h3{margin:0 0 .5rem}
+.public-site .section-research .research-entry .meta{margin:.4rem 0 .7rem}
+.public-site .section-research .research-detail{border-top:1px solid var(--line);padding-top:.7rem;margin-top:.8rem}
+.public-site .section-research .research-detail summary{cursor:pointer;color:#32695f;font-weight:650;font-size:.9rem}
+html.public-dark .public-site .section-research .research-detail summary,html.public-dark .public-site.layout-home .home-research .research-index{color:#a9c9c1}
+
+
+/* V0.7B.3 — common public page rhythm; leave the approved hero intact. */
+.public-site:not(.layout-home) main{position:relative;isolation:isolate;max-width:none;padding:clamp(1.4rem,23.04px,2rem) clamp(1.2rem,54.64px,3rem) 3rem}
+.public-site:not(.layout-home) main{padding-inline:clamp(1.2rem,68.3px,7rem)}
+.public-site:not(.layout-home) .page-intro{max-width:none;margin:0 0 1.1rem;padding:0 0 .65rem}
+.public-site:not(.layout-home) .page-intro h1{font-size:clamp(2.25rem,50.542px,3.05rem);margin:.1rem 0 .35rem}
+.public-site:not(.layout-home) .page-intro .eyebrow{margin:0 0 .3rem}
+.public-site:not(.layout-home) .section-prose p:first-child{margin-top:0}
+.public-site.layout-article main>article{max-width:76ch}
+.public-site.layout-article .article-back{margin:0 0 1rem}
+.public-site .home-following{position:relative;isolation:isolate}
+.public-site .inner-atmosphere{position:absolute;top:0;left:0;right:0;height:min(780px,100%);pointer-events:none;overflow:hidden;z-index:-1;color:#477b83;mask-image:linear-gradient(#000 65%,transparent)}
+.public-site .inner-atmosphere svg{display:block;width:100%;height:100%;opacity:.095}
+html.public-dark .public-site .inner-atmosphere{color:#a9c9c1}
+
+.public-site .profile-location{display:flex;align-items:center;gap:.45rem}
+.public-site .profile-location svg{width:20px;height:20px;flex:0 0 20px;color:var(--accent)}
+.public-site .profile-pronunciation{font-size:.85rem;font-weight:600;text-align:center;color:var(--muted);margin:.12rem 0 .25rem}
+.public-site.layout-about .about-profile .section-image{margin-bottom:.35rem}
+.public-site.layout-about .section-intro.has-image{grid-template-columns:minmax(0,1fr) minmax(220px,clamp(240px,284.16px,285px));gap:clamp(1.5rem,54.64px,4rem)}
+.public-site .journey-layout{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(1.7rem,68.3px,5rem);align-items:start}
+.public-site .journey-overview{min-width:0;max-width:48ch}
+.public-site .journey-overview .section-intro{margin-bottom:0}
+.public-site .journey-overview .section-prose{font-size:1rem}
+.public-site .journey-layout .entries-journey{max-width:none;margin:0;gap:1rem;border-left:1px solid #729d98;padding-left:1.6rem}
+.public-site .journey-layout .journey-milestone{margin:0;min-width:0;padding:1.15rem 1.4rem}
+.public-site .journey-layout .journey-milestone::before{left:calc(-1.6rem - 7px);top:1.4rem}
+.public-site .journey-milestone h2{font-size:clamp(1.15rem,27.32px,1.55rem);margin:.25rem 0 .65rem}
+.public-site .journey-milestone .meta{font-size:.8rem;color:var(--muted);font-weight:650;margin:0 0 .3rem}
+.public-site .journey-milestone-copy{min-width:0}
+.public-site .journey-milestone-copy>p{margin:.45rem 0}
+.public-site .journey-milestone.has-milestone-image{display:grid;grid-template-columns:minmax(0,1fr) minmax(100px,155px);align-items:start;gap:1.1rem}
+.public-site .journey-milestone .section-image{margin:0}
+.public-site .journey-milestone .section-image img{width:100%;max-height:215px;object-fit:contain;border-radius:12px}
+
+
+/* V0.7B.4: a vertical Journey timeline must override the generic homepage grid. */
+.public-site .journey-layout .content-entries.entries-journey,
+.public-site.layout-home .journey-layout .content-entries.entries-journey{grid-template-columns:minmax(0,1fr);align-items:start}
+.public-site .journey-layout{grid-template-columns:minmax(0,.66fr) minmax(0,1.34fr)}
+.public-site .journey-home-heading{margin-bottom:1.15rem}
+.public-site .journey-home-heading h2{font-size:clamp(2rem,49.176px,3.25rem);line-height:1.12;max-width:13ch;margin:.25rem 0 .8rem}
+.public-site .journey-milestone-heading{display:flex;align-items:baseline;justify-content:space-between;gap:.25rem 1rem;flex-wrap:wrap}
+.public-site .journey-milestone-heading h2,.public-site .journey-milestone-heading h3{font-size:clamp(1.15rem,27.32px,1.55rem);margin:0;min-width:0}
+.public-site .journey-milestone-heading .journey-date{color:var(--accent);font-size:.78rem;font-weight:650;margin:0}
+.public-site .journey-milestone-copy>.meta{margin:.4rem 0 .65rem}
+.public-site .journey-milestone-copy>p:not(.meta){font-size:.94rem}
+.public-site .journey-layout .journey-milestone::before{box-sizing:border-box;left:calc(-1.6rem - 7px);width:14px;height:14px;top:1.4rem}
+html.public-dark .public-site .journey-milestone-heading .journey-date{color:#a9c9c1}
+
+
+/* V0.7B.5: repeat the approved right-weighted orbital motif throughout long public pages. */
+.public-site .inner-atmosphere{height:100%;mask-image:none;background-image:url('orbit-light.svg');background-repeat:repeat-y;background-position:right top;background-size:max(950px,100%) auto;opacity:.115}
+.public-site .inner-atmosphere svg{display:none}
+html.public-dark .public-site .inner-atmosphere{background-image:url('orbit-dark.svg');opacity:.115}
+
+.public-site .journey-milestone.has-milestone-image{grid-template-columns:minmax(0,1fr) minmax(120px,185px);align-items:center}
+.public-site .journey-milestone .section-image figcaption{font-size:.73rem;line-height:1.45;text-align:center;color:var(--muted);margin:.35rem 0 0}
+.public-site .journey-milestone .section-image img{max-height:220px;object-fit:contain;border-radius:8px}
+.public-site .journey-detail .section-image{max-width:440px;margin:1rem 0 0}
+.public-site .journey-detail .section-image img{max-height:none}
+
+
+
+/* V0.7B.6 — balanced full-width inner artwork, compact About identity, stable Journey photos. */
+.public-site .inner-atmosphere{background-position:center top;background-size:100% auto}
+
+.public-site .profile-identity{display:flex;flex-direction:column;align-items:center;gap:.08rem;margin:0;text-align:center}
+.public-site .profile-name{font-size:1.08rem;line-height:1.3;font-weight:700;color:var(--ink)}
+.public-site .profile-pronunciation{font-size:.82rem;font-weight:400;font-style:italic;line-height:1.35;margin:0;color:var(--muted)}
+.public-site.layout-about .section-intro.has-image{grid-template-columns:minmax(0,1fr) minmax(240px,clamp(270px,307.2px,285px))}.public-site.layout-about .about-profile .section-image img{display:block;max-width:clamp(200px,253.44px,265px);margin-inline:auto}
+.public-site .journey-milestone.has-milestone-image{align-items:start}
+.public-site .journey-milestone>.section-image{align-self:start}
+
+/* V0.7B.7 — shared captions and scientific editorial layout. */
+.public-site .section-image figcaption,.public-site .article-figure figcaption,.public-site .journey-milestone .section-image figcaption{font-size:.8rem;line-height:1.5;color:var(--muted);margin:.4rem 0 0;text-align:justify;text-align-last:left;hyphens:auto;overflow-wrap:anywhere}
+.public-site .about-profile .profile-identity{text-align:center;text-align-last:center}
+.public-site .journey-milestone>.section-image,.public-site .journey-detail .section-image{display:grid;width:fit-content;max-width:100%;justify-self:center;margin-inline:auto}
+.public-site .journey-detail .section-image{max-width:min(440px,100%);margin-inline:0}
+.public-site .journey-milestone .section-image img{display:block;width:auto;max-width:100%;height:auto;margin-inline:auto}
+.public-site .journey-milestone .section-image figcaption{contain:inline-size}
+.public-site .journey-overview .journey-illustration{width:min(100%,320px);margin:1.3rem 0 1rem}
+.public-site .journey-illustration img{display:block;width:100%;height:auto;max-height:none;border-radius:0;mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent),linear-gradient(to bottom,transparent,#000 8%,#000 90%,transparent);mask-composite:intersect}
+.public-site .section-research .research-overview{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(1.5rem,68.3px,5rem);max-width:none;align-items:start;margin-bottom:2rem}
+.public-site .research-guide{border-left:1px solid var(--line);padding-left:clamp(1rem,40.98px,2rem);min-width:0}
+.public-site .research-guide h2{font-size:1rem;margin:0 0 .5rem}
+.public-site .research-guide ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.public-site .research-guide a{font-size:.9rem}
+.public-site .section-research .research-group>h2{scroll-margin-top:6rem}
+.public-site .section-research .entries-research{grid-template-columns:minmax(0,1fr);gap:0}
+.public-site .section-research .entries-research .research-entry{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(1.2rem,54.64px,4rem);align-items:start;padding:1.4rem 0}
+.public-site .section-research .entries-research .research-entry+.research-entry{border-top:1px solid var(--line)}
+.public-site .section-research .entries-research .research-entry.has-research-figure{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+.public-site .research-entry-heading,.public-site .research-entry-copy,.public-site .research-entry-text{min-width:0;overflow-wrap:anywhere}
+.public-site .research-entry-copy>p:first-child{margin-top:0}
+.public-site .section-research .entries-research .research-entry p:not(.meta){max-width:none}
+.public-site .section-research .entries-research .research-figure{margin:0;min-width:0;width:100%;max-width:500px;justify-self:center}
+.public-site .research-figure>a:first-child{display:block}
+.public-site .section-research .entries-research .research-figure img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain;border-radius:4px;background:transparent}
+.public-site .figure-enlarge{display:inline-block;font-size:.8rem;margin:.5rem 0 0}
+.public-site .section-research .research-interest .entries-research{grid-template-columns:minmax(0,1fr)}
+.public-site .research-entry-copy p,.public-site .research-overview .section-prose p,.public-site .journey-overview .section-prose p,.public-site .home-journey .journey-overview>p:not(:has(a)),.public-site .journey-milestone-copy>p:not(.meta),.public-site .journey-detail p,.public-site .home-research .research-preview-item p:not(.research-index):not(.home-detail):not(:has(a)){text-align:justify;text-align-last:left;hyphens:auto}
+
+
+/* V0.7B.8 — readable captions at narrow widths and expandable research figure panels. */
+.public-site .section-image figcaption,.public-site .article-figure figcaption,.public-site .journey-milestone .section-image figcaption{font-size:.8rem;line-height:1.5;color:var(--muted);text-align:left;text-align-last:auto;hyphens:none;word-break:normal;overflow-wrap:break-word}
+.public-site .research-figure{container-type:inline-size}
+@container (min-width:440px){.public-site .research-figure .research-caption-long{ text-align:justify;text-align-last:left;hyphens:none }}
+.public-site .journey-milestone .section-image figcaption{ text-align:left;text-align-last:auto;hyphens:none }
+/* Keep the intrinsic photo width; a container on a fit-content Journey figure would collapse it. */
+.public-site .journey-milestone .section-image{container-type:normal}
+.public-site .research-figure-panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem 1rem;min-width:0;width:100%;max-width:620px;justify-self:center;align-items:start}
+.public-site .section-research .entries-research .research-entry:has(.research-figure-panel){grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.25rem,40.98px,3rem)}
+.public-site .research-figure-panel .research-figure img,.public-site .research-figure img{background:#fff;border-radius:4px}
+.public-site .section-research .entries-research .research-figure-panel .research-figure img{height:clamp(112px,218.56px,200px);width:100%;object-fit:contain;background:#fff}
+.public-site .research-supporting-figures{display:grid;gap:1rem;margin:1rem 0 0;max-width:400px}
+.public-site .research-supporting-figures .research-figure{justify-self:start}
+
+
+/* V0.7B.9 — multiple figures span the full research entry, not only its right column. */
+.public-site .section-research .entries-research .research-entry.research-entry-wide-panel:has(.research-figure-panel){grid-template-columns:minmax(0,1fr);gap:1.25rem}
+.public-site .research-entry-wide-panel .research-entry-text{max-width:900px;width:100%}
+.public-site .research-entry-wide-panel .research-figure-panel{max-width:1050px;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem clamp(1rem,54.64px,3rem);justify-self:center}
+.public-site .section-research .entries-research .research-entry-wide-panel .research-figure-panel .research-figure{max-width:440px}
+.public-site .section-research .entries-research .research-entry-wide-panel .research-figure-panel .research-figure img{height:clamp(150px,300.52px,280px);width:100%;object-fit:contain}
+
+
+/* V0.7B.10: a stable photo column, regardless of the intrinsic photo aspect ratio. */
+.public-site .journey-milestone>.section-image{display:block;width:100%;min-width:0;max-width:100%;justify-self:start;margin-inline:0}
+.public-site .journey-milestone>.section-image img{display:block;width:auto;max-width:100%;height:auto;margin-inline:0}
+.public-site .journey-milestone>.section-image figcaption{contain:none;width:100%;max-width:100%;text-align:left;text-align-last:auto;hyphens:none;word-break:normal;overflow-wrap:break-word}
+
+
+/* Phase 7C: compact bibliography, no article cards or clipped descriptions. */
+.public-site .publication-list.entries-publications{display:block;max-width:none;width:100%;padding:0}
+.public-site .publication-group{margin:1.25rem 0 2rem}
+.public-site .publication-group>h2,.public-site .publication-group>h3{font-size:1.2rem;color:var(--ink);margin:0 0 .4rem;border-bottom:1px solid var(--line);padding-bottom:.55rem}
+.public-site .publication-item{padding:1rem 0;border-bottom:1px solid var(--line);max-width:none;min-width:0;overflow-wrap:anywhere}
+.public-site .publication-item h3,.public-site .publication-item h4{font-size:clamp(1.05rem,19.124px,1.3rem);line-height:1.45;margin:.35rem 0;color:var(--ink)}
+.public-site .publication-item h4 a{color:inherit;text-decoration:none}
+.public-site .publication-item h4 a:hover,.public-site .publication-item h4 a:focus-visible{text-decoration:underline}
+.public-site .publication-status{font-size:.75rem;letter-spacing:.055em;text-transform:uppercase;color:var(--accent);font-weight:650;margin:0;line-height:1.5}
+.public-site .publication-item .meta{font-size:.92rem;color:var(--muted);max-width:92ch;margin:.3rem 0;text-align:left}
+.public-site .publication-item>p:not(.meta):not(.publication-status){max-width:85ch}
+.public-site .publication-empty{color:var(--muted)}
+
+/* V0.7C.1: author-name styles; only the selected exact author is highlighted. */
+.public-site .publication-item .publication-authors{white-space:pre-line;text-align:left;overflow-wrap:anywhere}
+.public-site .publication-author.author-bold{font-weight:700}
+.public-site .publication-author.author-italic{font-style:italic}
+.public-site .publication-author.author-underline{text-decoration:underline;text-underline-offset:.14em}
+.public-site .publication-author.author-accent{color:#315e58}
+html.public-dark .public-site .publication-author.author-accent{color:#a9c9c1}
+
+.public-site .publication-author.author-navy{color:#203f68}
+html.public-dark .public-site .publication-author.author-navy{color:#b9d2fa}
+.public-site .publication-author.author-blue{color:#175b9c}
+html.public-dark .public-site .publication-author.author-blue{color:#a8d4ff}
+.public-site .publication-author.author-burgundy{color:#922f4e}
+html.public-dark .public-site .publication-author.author-burgundy{color:#ffb6c8}
+.public-site .publication-author.author-purple{color:#68418e}
+html.public-dark .public-site .publication-author.author-purple{color:#dbc4ff}
+.public-site .publication-author.author-green{color:#30623a}
+html.public-dark .public-site .publication-author.author-green{color:#b9e4b4}
+.public-site .publication-author.author-copper{color:#95501d}
+html.public-dark .public-site .publication-author.author-copper{color:#ffc78e}
+.public-site .publication-author.author-charcoal{color:#39434c}
+html.public-dark .public-site .publication-author.author-charcoal{color:#e0e5eb}
+
+/* V0.7C.2: non-modal local manager outcome notifications. */
+.manager-notification{position:fixed;z-index:10000;top:16px;right:16px;width:min(400px,calc(1366px - 32px));max-height:calc(768px - 32px);overflow:auto;display:flex;align-items:flex-start;gap:12px;padding:15px 14px 15px 17px;border:1px solid;border-left:5px solid;border-radius:10px;box-shadow:0 8px 26px #14263226;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:left;overflow-wrap:anywhere}
+.manager-notification.success{background:#eaf6ee;color:#19502e;border-color:#4b9662}
+.manager-notification.error{background:#fff0ef;color:#821e24;border-color:#c54c51}
+.manager-notification>div{flex:1;min-width:0}.manager-notification strong{display:block;font-size:16px}.manager-notification p{margin:4px 0 0;color:inherit;white-space:pre-wrap}
+.manager-notification .notification-close{flex:none;width:32px;height:32px;padding:0;border:1px solid currentColor;border-radius:6px;background:transparent;color:inherit;font:22px/1 system-ui;cursor:pointer}.manager-notification .notification-close:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+
+/* V0.7D: keep contextual homepage labels; dedicated page titles stand alone. */
+.public-site.layout-home .home-block .block-heading .eyebrow,.public-site.layout-home .journey-home-heading .eyebrow{font-size:clamp(.84rem,13.66px,.94rem);letter-spacing:.12em;font-weight:650;line-height:1.5;margin-bottom:.6rem}
+.public-site .site-links a{font-size:.94rem}.public-site .site-links{gap:.3rem .85rem}
+
+/* Achievements: restrained editorial lists, optional supporting certificate images. */
+.public-site .achievement-list{display:grid;gap:1.5rem;margin:1.6rem 0 0}.public-site .achievement-group{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:1rem 2.4rem;border-top:1px solid var(--line);padding:1.2rem 0 0;min-width:0}.public-site .achievement-group>h2,.public-site .achievement-group>h3{font-size:clamp(1.1rem,24.588px,1.45rem);margin:0;color:var(--accent);letter-spacing:-.02em}.public-site .achievement-items{display:grid;gap:0;min-width:0}.public-site .achievement-item{padding:.85rem 0;border-bottom:1px solid var(--line);min-width:0}.public-site .achievement-item:first-child{padding-top:0}.public-site .achievement-item:last-child{border-bottom:0;padding-bottom:0}.public-site .achievement-item h3,.public-site .achievement-item h4{font-size:clamp(1rem,19.124px,1.2rem);line-height:1.4;margin:0 0 .35rem;color:var(--ink);letter-spacing:-.015em;overflow-wrap:anywhere}.public-site .achievement-item .meta{font-size:.88rem;color:var(--muted);margin:0 0 .35rem}.public-site .achievement-copy{min-width:0}.public-site .achievement-copy p:not(.meta){max-width:72ch;margin:.45rem 0;text-align:justify;hyphens:none}.public-site .achievement-item.has-achievement-image{display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,185px);gap:1rem;align-items:start}.public-site .achievement-image{margin:0;min-width:0}.public-site .achievement-image img{width:100%;height:auto;max-height:220px;object-fit:contain;object-position:left top}.public-site .achievement-image figcaption{text-align:left;hyphens:none}.public-site .achievement-preview{margin-top:0;gap:1rem}.public-site .achievement-group:first-child{border-top:0;padding-top:0}
+
+
+/* Phase 7E: project portfolio, shared identity and editable optional screenshot. */
+.public-site .project-list{display:grid;gap:0;margin:1.5rem 0 0}.public-site .project-item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:start;gap:1.2rem 2.5rem;padding:1.6rem 0;border-top:1px solid var(--line);min-width:0}.public-site .project-item:first-child{border-top:0;padding-top:.5rem}.public-site .project-identity,.public-site .project-copy{min-width:0}.public-site .project-identity h2,.public-site .project-identity h3{margin:0 0 .45rem;font-size:clamp(1.65rem,35.516px,2.4rem);line-height:1.2;color:var(--ink);letter-spacing:-.035em;overflow-wrap:anywhere}.public-site .project-identity .meta{margin:.35rem 0;color:var(--muted);font-size:.9rem}.public-site .project-status{color:var(--accent);font-size:.84rem;font-weight:650;margin:.6rem 0 0}.public-site .project-copy>p{max-width:78ch;margin:0 0 .85rem;text-align:justify;hyphens:none;overflow-wrap:anywhere}.public-site .project-copy .project-summary{font-weight:550;color:var(--ink)}.public-site .project-links{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem 1.3rem;margin:1.2rem 0 0}.public-site .project-links a{max-width:100%;overflow-wrap:anywhere}.public-site .project-item.has-project-image{grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr) minmax(0,1.1fr)}.public-site .project-image{margin:0;min-width:0;width:100%}.public-site .project-image img{display:block;width:100%;height:auto;max-height:320px;object-fit:contain;object-position:left top;border-radius:8px}.public-site .project-image figcaption{text-align:left;hyphens:none}.public-site .project-preview{margin-top:0}.public-site .project-preview .project-identity h3{font-size:clamp(1.45rem,28.686px,2rem)}
+
+
+
+/* V0.7F: explicit section hierarchy, responsive Journey title and project gallery. */
+.public-site.layout-home .home-block .block-heading .eyebrow,.public-site.layout-home .journey-home-heading .eyebrow{font-size:1.125rem;letter-spacing:.095em;font-weight:650;line-height:1.4}
+.public-site.layout-home .home-block .block-heading h2,.public-site.layout-home .journey-home-heading h2{font-size:clamp(1.8rem,34.15px,2.25rem);line-height:1.2;max-width:none}
+.public-site .project-brand{display:flex;align-items:center;gap:.7rem;min-width:0;margin-bottom:.55rem}
+.public-site .project-logo{width:42px;height:42px;object-fit:contain;flex:none;border-radius:10px}
+.public-site .project-identity h2,.public-site .project-identity h3,.public-site .project-preview .project-identity h3{font-size:clamp(1.35rem,25.954px,1.625rem);margin:0;line-height:1.25}
+.public-site .project-item.has-project-image{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:1rem 2.5rem}
+.public-site .project-item.has-project-image .project-identity{grid-column:1;grid-row:1}
+.public-site .project-item.has-project-image .project-copy{grid-column:1;grid-row:2}
+.public-site .project-item.has-project-image>.project-image{grid-column:2;grid-row:1/span 2;max-width:none;align-self:start}
+.public-site .project-item.has-project-image>.project-image img{max-height:none;max-width:100%;border:1px solid var(--line);border-radius:6px}
+.public-site .project-gallery{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin-top:.6rem}
+.public-site .project-gallery .project-image img{max-height:none;border:1px solid var(--line)}
+.public-site .section-contact .section-intro{align-items:start}.public-site .section-contact .about-profile{justify-self:start;width:100%;max-width:440px;padding:1rem 0}.public-site .section-contact .profile-socials{flex-wrap:wrap}.public-site .cv-availability{color:var(--muted)}
+.public-site.layout-home .journey-home-heading h2{white-space:nowrap;font-size:clamp(1.75rem,31.418px,2.25rem)}
+
+.public-site .cv-related{display:flex;flex-wrap:wrap;gap:.7rem 1.5rem;margin:1.2rem 0}.public-site .cv-related:empty{display:none}
+.public-site .section-contact .profile-email{display:inline-flex;align-items:center;gap:.45rem;max-width:100%;vertical-align:middle}.public-site .section-contact .profile-email svg{width:20px;height:20px;flex:0 0 20px}.public-site .section-contact .profile-email span{min-width:0;overflow-wrap:anywhere}
+
+/* V0.7G — journal editorial index, readable notes and optional educational schematics. */
+.public-site.layout-journal #journal-results,.public-site.layout-home .latest-notes .journal-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.public-site .journal-grid .journal-entry{display:grid;grid-template-columns:minmax(170px,.75fr) minmax(0,2.25fr);gap:.7rem 2.5rem;background:none;box-shadow:none;border:0;border-radius:0;border-bottom:1px solid var(--line);padding:1.25rem 0;min-width:0}
+.public-site .journal-grid .journal-entry[hidden]{display:none}
+.public-site .journal-entry .note-meta,.public-site .journal-entry .note-copy{min-width:0}.public-site .journal-entry .eyebrow{font-size:.83rem;color:var(--accent);letter-spacing:.09em;margin:0 0 .35rem}.public-site .journal-entry .meta{margin:0;font-size:.88rem}.public-site .journal-entry h2{font-size:clamp(1.15rem,22.539px,1.5rem);margin:0 0 .35rem;line-height:1.35}.public-site .journal-entry .note-copy>p{margin:.35rem 0 .65rem;max-width:78ch;hyphens:none}.public-site .note-read{display:inline-block;font-size:.88rem}.public-site .journal-tools #journal-clear{padding:.65rem .9rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-weight:600}.public-site .journal-empty{color:var(--muted)}
+.public-site.layout-article main>article,.public-site.layout-article .related-notes{max-width:76ch;margin-inline:auto}.public-site.layout-article .article-body p{text-align:justify;hyphens:none}.public-site .article-figure-link{display:inline-block;margin:.35rem 0 0;font-size:.85rem}.public-site .related-notes{border-top:1px solid var(--line);margin-top:2rem;padding-top:1rem}.public-site .related-notes h2{font-size:1.35rem;margin:0 0 .7rem}.public-site .related-notes ul,.public-site .science-reading ul{padding-left:1.25rem}.public-site .related-notes li,.public-site .science-reading li{margin:.5rem 0;overflow-wrap:anywhere}
+.public-site .science-scope{max-width:85ch;color:var(--muted);font-size:.92rem;border-left:3px solid var(--accent);padding-left:.8rem}.public-site .concept-lab{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:1.6rem 0 0}.public-site .concept-extra{border-top:1px solid var(--line);padding-top:.9rem;margin-top:1.1rem}.public-site .concept-extra summary{cursor:pointer;color:var(--accent);font-weight:650}.public-site .concept-extra>p{max-width:76ch;color:var(--muted)}.public-site .explorer-explanations .section-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 2rem}.public-site .explorer-explanations .section-tile{background:none;box-shadow:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:.9rem 0}.public-site .explorer-explanations .section-tile h3{margin:0 0 .5rem}.public-site .science-reading{margin-top:1.5rem;border-top:1px solid var(--line);padding-top:.5rem}.public-site .science-reading p{color:var(--muted);font-size:.9rem}
+
+
+/* V0.7G.1 — homepage contact uses the approved Contact profile. */
+.public-site .home-contact-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(1.5rem,68.3px,5rem);align-items:start}
+.public-site .home-contact .home-section-intro{min-width:0;max-width:74ch;margin:0}
+.public-site .home-contact .home-section-intro p{text-align:justify;hyphens:none;overflow-wrap:anywhere}
+.public-site .home-contact .about-profile{width:100%;max-width:440px;justify-self:start;padding:0;min-width:0}
+.public-site .home-contact .home-contact-title{font-size:1.25rem;line-height:1.35;margin:.4rem 0 .65rem}
+.public-site .home-contact .home-contact-social-title{font-size:1rem;margin:1rem 0 .5rem;color:var(--muted);font-weight:600}
+.public-site .home-contact .profile-socials{margin:.35rem 0 0;flex-wrap:wrap}
+.public-site .home-contact .profile-email{display:inline-flex;align-items:center;gap:.45rem;max-width:100%;vertical-align:middle}
+.public-site .home-contact .profile-email svg{width:20px;height:20px;flex:0 0 20px}
+.public-site .home-contact .profile-email span{min-width:0;overflow-wrap:anywhere}
+
+
+/* V0.8C: Keep the keyboard skip control above sticky navigation, even after scrolling. */
+.public-site .skip-link:focus{position:fixed;top:.5rem;left:1rem;z-index:100;outline:3px solid #32695f;outline-offset:2px}
+
+/* Desktop overview: desktop surface, short-page footer, native pinch. */
+html.desktop-overview body.public-site{width:1366px;max-width:none;min-width:0;margin:0 auto;zoom:var(--desktop-overview-zoom,1)}
+html.desktop-overview body.public-site:not(.layout-home){min-height:var(--desktop-overview-page-height,768px)}
+html.desktop-overview .public-site .molecule-view canvas{touch-action:pan-y pinch-zoom}
