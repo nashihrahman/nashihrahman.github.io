@@ -293,3 +293,24 @@ function amb(t,w){for(const a of AM){const al=Math.abs(a.y)<18?1-w:1;if(al<.02)c
  if(cfg.enabled==='no'){status.textContent='Static conceptual illustration · animation disabled by site settings.';status.hidden=false;return;}
  init();
 })();
+
+// Contact usability: only the approved visible address is copied, on explicit user action.
+(() => {
+ if(!document.body.classList.contains('public-site'))return;
+ for(const row of document.querySelectorAll('.profile-email-row')){
+  const address=row.querySelector('.profile-email span'),button=row.querySelector('.profile-email-copy'),feedback=row.querySelector('.profile-email-feedback');
+  if(!address||!button||!feedback)continue;
+  button.hidden=false;
+  button.addEventListener('click',async()=>{
+   if(button.disabled)return;
+   button.disabled=true;feedback.textContent='';feedback.dataset.copyState='';
+   try{
+    if(!navigator.clipboard||typeof navigator.clipboard.writeText!=='function')throw Error('Clipboard unavailable');
+    await navigator.clipboard.writeText(address.textContent);
+    feedback.dataset.copyState='success';feedback.textContent='Copied!';
+   }catch{
+    feedback.dataset.copyState='failure';feedback.textContent='Could not copy. Select and copy the email address.';
+   }finally{button.disabled=false;}
+  });
+ }
+})();

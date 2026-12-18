@@ -584,6 +584,20 @@ html.public-dark .public-site .publication-author.author-charcoal{color:#e0e5eb}
 /* V0.8C: Keep the keyboard skip control above sticky navigation, even after scrolling. */
 .public-site .skip-link:focus{position:fixed;top:.5rem;left:1rem;z-index:100;outline:3px solid #32695f;outline-offset:2px}
 
+/* Contact usability: compact copy control and accessible success/failure feedback. */
+.public-site .profile-contact .profile-email-row{display:flex;align-items:center;flex-wrap:wrap;gap:.35rem .5rem}
+.public-site .profile-email-row .profile-email{min-width:0;flex:0 1 auto}
+.public-site .profile-email-copy{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:5px;font:inherit;font-size:.8rem;line-height:1.2;padding:.35rem .55rem;min-height:32px}
+.public-site .profile-email-copy[hidden]{display:none}
+.public-site .profile-email-copy:disabled{opacity:.65;cursor:wait}
+.public-site .profile-email-feedback{font-size:.8rem;line-height:1.4;overflow-wrap:anywhere}
+.public-site .profile-email-feedback:empty{display:none}
+.public-site .profile-email-feedback[data-copy-state="success"]{color:#176536;font-weight:700}
+.public-site .profile-email-feedback[data-copy-state="failure"]{color:#9c3030;flex-basis:100%}
+html.public-dark .public-site .profile-email-feedback[data-copy-state="success"]{color:#9be3b4}
+html.public-dark .public-site .profile-email-feedback[data-copy-state="failure"]{color:#ffc0bb}
+
+
 /* Desktop overview: desktop surface, short-page footer, native pinch. */
 html.desktop-overview body.public-site{width:1366px;max-width:none;min-width:0;margin:0 auto;zoom:var(--desktop-overview-zoom,1)}
 html.desktop-overview body.public-site:not(.layout-home){min-height:var(--desktop-overview-page-height,768px)}
