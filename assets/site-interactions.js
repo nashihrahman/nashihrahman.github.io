@@ -314,3 +314,15 @@ function amb(t,w){for(const a of AM){const al=Math.abs(a.y)<18?1-w:1;if(al<.02)c
   });
  }
 })();
+
+// Cloudflare Web Analytics: only the real, HTTPS public website; never localhost or the manager.
+(() => {
+ if(typeof location==='undefined'||location.origin!=='https://nashihrahman.github.io')return;
+ if(!document.body.classList.contains('public-site')||document.getElementById('nr-cloudflare-analytics'))return;
+ const beacon=document.createElement('script');
+ beacon.id='nr-cloudflare-analytics';
+ beacon.type='module';
+ beacon.src='https://static.cloudflareinsights.com/beacon.min.js';
+ beacon.setAttribute('data-cf-beacon',JSON.stringify({token:'396de6216d1f49a9bb1f245d038f9f2d'}));
+ document.head.appendChild(beacon);
+})();
